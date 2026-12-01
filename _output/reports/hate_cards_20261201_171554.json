@@ -1,0 +1,831 @@
+{
+  "format": "Modern",
+  "source": "Videre API /archetypes/modern",
+  "window": {
+    "min_date": "2026-10-31",
+    "max_date": "2026-12-01",
+    "days": 31
+  },
+  "min_pct": 20,
+  "generated": "2026-12-01T17:15:54+00:00",
+  "archetypes": [
+    {
+      "name": "Eldrazi Ramp",
+      "count": 175,
+      "maindeck": [
+        {
+          "name": "Boseiju, Who Endures",
+          "avg": 1.9,
+          "pct": 99,
+          "category": "artifact hate"
+        },
+        {
+          "name": "Haywire Mite",
+          "avg": 1.0,
+          "pct": 96,
+          "category": "artifact hate"
+        }
+      ],
+      "sideboard": [
+        {
+          "name": "Nature's Claim",
+          "avg": 2.0,
+          "pct": 99,
+          "category": "artifact hate"
+        }
+      ]
+    },
+    {
+      "name": "Boros Energy",
+      "count": 138,
+      "maindeck": [
+        {
+          "name": "Blood Moon",
+          "avg": 1.2,
+          "pct": 40,
+          "category": "land hate"
+        }
+      ],
+      "sideboard": [
+        {
+          "name": "Obsidian Charmaw",
+          "avg": 2.8,
+          "pct": 99,
+          "category": "artifact hate"
+        },
+        {
+          "name": "Rest in Peace",
+          "avg": 1.7,
+          "pct": 71,
+          "category": "graveyard hate"
+        },
+        {
+          "name": "Blood Moon",
+          "avg": 1.2,
+          "pct": 68,
+          "category": "land hate"
+        },
+        {
+          "name": "Prismatic Ending",
+          "avg": 1.1,
+          "pct": 31,
+          "category": "artifact hate"
+        },
+        {
+          "name": "Damping Sphere",
+          "avg": 1.9,
+          "pct": 25,
+          "category": "land hate"
+        }
+      ]
+    },
+    {
+      "name": "Amulet Titan",
+      "count": 116,
+      "maindeck": [
+        {
+          "name": "Boseiju, Who Endures",
+          "avg": 2.9,
+          "pct": 100,
+          "category": "artifact hate"
+        }
+      ],
+      "sideboard": [
+        {
+          "name": "Force of Vigor",
+          "avg": 1.6,
+          "pct": 98,
+          "category": "artifact hate"
+        }
+      ]
+    },
+    {
+      "name": "Affinity",
+      "count": 99,
+      "maindeck": [],
+      "sideboard": [
+        {
+          "name": "Consign to Memory",
+          "avg": 2.9,
+          "pct": 95,
+          "category": "counter"
+        },
+        {
+          "name": "Damping Sphere",
+          "avg": 1.7,
+          "pct": 81,
+          "category": "land hate"
+        },
+        {
+          "name": "Blood Moon",
+          "avg": 1.3,
+          "pct": 33,
+          "category": "land hate"
+        },
+        {
+          "name": "Thoughtseize",
+          "avg": 3.5,
+          "pct": 30,
+          "category": "discard"
+        }
+      ]
+    },
+    {
+      "name": "Ruby Storm",
+      "count": 78,
+      "maindeck": [
+        {
+          "name": "Boseiju, Who Endures",
+          "avg": 1.9,
+          "pct": 22,
+          "category": "artifact hate"
+        }
+      ],
+      "sideboard": [
+        {
+          "name": "Prismatic Ending",
+          "avg": 3.6,
+          "pct": 78,
+          "category": "artifact hate"
+        },
+        {
+          "name": "Thoughtseize",
+          "avg": 3.9,
+          "pct": 44,
+          "category": "discard"
+        },
+        {
+          "name": "Nature's Claim",
+          "avg": 3.3,
+          "pct": 24,
+          "category": "artifact hate"
+        }
+      ]
+    },
+    {
+      "name": "Rakdos Midrange",
+      "count": 76,
+      "maindeck": [
+        {
+          "name": "Thoughtseize",
+          "avg": 4.0,
+          "pct": 100,
+          "category": "discard"
+        },
+        {
+          "name": "Blood Moon",
+          "avg": 1.0,
+          "pct": 93,
+          "category": "land hate"
+        }
+      ],
+      "sideboard": [
+        {
+          "name": "Blood Moon",
+          "avg": 1.1,
+          "pct": 93,
+          "category": "land hate"
+        },
+        {
+          "name": "Obsidian Charmaw",
+          "avg": 2.6,
+          "pct": 91,
+          "category": "artifact hate"
+        },
+        {
+          "name": "Inquisition of Kozilek",
+          "avg": 1.3,
+          "pct": 89,
+          "category": "discard"
+        }
+      ]
+    },
+    {
+      "name": "Izzet Prowess",
+      "count": 63,
+      "maindeck": [],
+      "sideboard": [
+        {
+          "name": "Consign to Memory",
+          "avg": 3.9,
+          "pct": 98,
+          "category": "counter"
+        },
+        {
+          "name": "Obsidian Charmaw",
+          "avg": 1.3,
+          "pct": 49,
+          "category": "artifact hate"
+        }
+      ]
+    },
+    {
+      "name": "Jeskai Energy",
+      "count": 57,
+      "maindeck": [
+        {
+          "name": "Solitude",
+          "avg": 4.0,
+          "pct": 100,
+          "category": "removal"
+        },
+        {
+          "name": "Consign to Memory",
+          "avg": 1.4,
+          "pct": 72,
+          "category": "counter"
+        },
+        {
+          "name": "Prismatic Ending",
+          "avg": 1.0,
+          "pct": 46,
+          "category": "artifact hate"
+        }
+      ],
+      "sideboard": [
+        {
+          "name": "Obsidian Charmaw",
+          "avg": 3.4,
+          "pct": 96,
+          "category": "artifact hate"
+        },
+        {
+          "name": "Consign to Memory",
+          "avg": 2.3,
+          "pct": 95,
+          "category": "counter"
+        },
+        {
+          "name": "Prismatic Ending",
+          "avg": 1.0,
+          "pct": 58,
+          "category": "artifact hate"
+        }
+      ]
+    },
+    {
+      "name": "Living End",
+      "count": 48,
+      "maindeck": [
+        {
+          "name": "Force of Negation",
+          "avg": 4.0,
+          "pct": 100,
+          "category": "counter"
+        }
+      ],
+      "sideboard": [
+        {
+          "name": "Force of Vigor",
+          "avg": 1.9,
+          "pct": 98,
+          "category": "artifact hate"
+        },
+        {
+          "name": "Obsidian Charmaw",
+          "avg": 1.4,
+          "pct": 38,
+          "category": "artifact hate"
+        }
+      ]
+    },
+    {
+      "name": "Neobrand",
+      "count": 46,
+      "maindeck": [
+        {
+          "name": "Consign to Memory",
+          "avg": 4.0,
+          "pct": 100,
+          "category": "counter"
+        },
+        {
+          "name": "Boseiju, Who Endures",
+          "avg": 1.0,
+          "pct": 85,
+          "category": "artifact hate"
+        }
+      ],
+      "sideboard": [
+        {
+          "name": "Nature's Claim",
+          "avg": 2.5,
+          "pct": 74,
+          "category": "artifact hate"
+        }
+      ]
+    },
+    {
+      "name": "Esper Blink",
+      "count": 45,
+      "maindeck": [
+        {
+          "name": "Solitude",
+          "avg": 4.0,
+          "pct": 100,
+          "category": "removal"
+        },
+        {
+          "name": "Thoughtseize",
+          "avg": 3.9,
+          "pct": 100,
+          "category": "discard"
+        },
+        {
+          "name": "Witch Enchanter",
+          "avg": 3.8,
+          "pct": 78,
+          "category": "artifact hate"
+        },
+        {
+          "name": "Consign to Memory",
+          "avg": 1.4,
+          "pct": 60,
+          "category": "counter"
+        },
+        {
+          "name": "Pest Control",
+          "avg": 2.0,
+          "pct": 49,
+          "category": "artifact hate"
+        },
+        {
+          "name": "Prismatic Ending",
+          "avg": 2.8,
+          "pct": 31,
+          "category": "artifact hate"
+        }
+      ],
+      "sideboard": [
+        {
+          "name": "Consign to Memory",
+          "avg": 3.1,
+          "pct": 100,
+          "category": "counter"
+        },
+        {
+          "name": "White Orchid Phantom",
+          "avg": 2.1,
+          "pct": 64,
+          "category": "artifact hate"
+        },
+        {
+          "name": "Ashiok, Dream Render",
+          "avg": 1.5,
+          "pct": 31,
+          "category": "graveyard hate"
+        },
+        {
+          "name": "Force of Negation",
+          "avg": 1.3,
+          "pct": 27,
+          "category": "counter"
+        }
+      ]
+    },
+    {
+      "name": "Goryo's Vengeance",
+      "count": 44,
+      "maindeck": [
+        {
+          "name": "Thoughtseize",
+          "avg": 3.4,
+          "pct": 98,
+          "category": "discard"
+        },
+        {
+          "name": "Force of Negation",
+          "avg": 2.2,
+          "pct": 98,
+          "category": "counter"
+        },
+        {
+          "name": "Solitude",
+          "avg": 4.0,
+          "pct": 95,
+          "category": "removal"
+        },
+        {
+          "name": "Prismatic Ending",
+          "avg": 2.1,
+          "pct": 95,
+          "category": "artifact hate"
+        },
+        {
+          "name": "Consign to Memory",
+          "avg": 1.3,
+          "pct": 34,
+          "category": "counter"
+        }
+      ],
+      "sideboard": [
+        {
+          "name": "Consign to Memory",
+          "avg": 3.6,
+          "pct": 98,
+          "category": "counter"
+        }
+      ]
+    },
+    {
+      "name": "Dimir Midrange",
+      "count": 44,
+      "maindeck": [
+        {
+          "name": "Thoughtseize",
+          "avg": 3.7,
+          "pct": 86,
+          "category": "discard"
+        },
+        {
+          "name": "Force of Negation",
+          "avg": 3.1,
+          "pct": 84,
+          "category": "counter"
+        },
+        {
+          "name": "Harbinger of the Seas",
+          "avg": 1.4,
+          "pct": 59,
+          "category": "land hate"
+        },
+        {
+          "name": "Consign to Memory",
+          "avg": 1.4,
+          "pct": 25,
+          "category": "counter"
+        }
+      ],
+      "sideboard": [
+        {
+          "name": "Consign to Memory",
+          "avg": 3.6,
+          "pct": 100,
+          "category": "counter"
+        },
+        {
+          "name": "Harbinger of the Seas",
+          "avg": 2.0,
+          "pct": 84,
+          "category": "land hate"
+        }
+      ]
+    },
+    {
+      "name": "Grixis Reanimator",
+      "count": 37,
+      "maindeck": [
+        {
+          "name": "Thoughtseize",
+          "avg": 4.0,
+          "pct": 100,
+          "category": "discard"
+        },
+        {
+          "name": "Inquisition of Kozilek",
+          "avg": 1.2,
+          "pct": 62,
+          "category": "discard"
+        }
+      ],
+      "sideboard": [
+        {
+          "name": "Consign to Memory",
+          "avg": 3.7,
+          "pct": 100,
+          "category": "counter"
+        },
+        {
+          "name": "Damping Sphere",
+          "avg": 2.0,
+          "pct": 81,
+          "category": "land hate"
+        }
+      ]
+    },
+    {
+      "name": "Mono-Black Midrange",
+      "count": 35,
+      "maindeck": [
+        {
+          "name": "Thoughtseize",
+          "avg": 4.0,
+          "pct": 100,
+          "category": "discard"
+        },
+        {
+          "name": "Inquisition of Kozilek",
+          "avg": 2.0,
+          "pct": 100,
+          "category": "discard"
+        }
+      ],
+      "sideboard": [
+        {
+          "name": "Damping Sphere",
+          "avg": 2.0,
+          "pct": 91,
+          "category": "land hate"
+        },
+        {
+          "name": "Ashiok, Dream Render",
+          "avg": 1.0,
+          "pct": 91,
+          "category": "graveyard hate"
+        },
+        {
+          "name": "Force of Despair",
+          "avg": 1.0,
+          "pct": 89,
+          "category": "removal"
+        }
+      ]
+    },
+    {
+      "name": "Temur Prowess",
+      "count": 34,
+      "maindeck": [],
+      "sideboard": [
+        {
+          "name": "Obsidian Charmaw",
+          "avg": 2.2,
+          "pct": 97,
+          "category": "artifact hate"
+        },
+        {
+          "name": "Consign to Memory",
+          "avg": 3.0,
+          "pct": 91,
+          "category": "counter"
+        }
+      ]
+    },
+    {
+      "name": "Domain Zoo",
+      "count": 29,
+      "maindeck": [
+        {
+          "name": "Leyline Binding",
+          "avg": 4.0,
+          "pct": 100,
+          "category": "removal"
+        },
+        {
+          "name": "Stubborn Denial",
+          "avg": 2.8,
+          "pct": 100,
+          "category": "counter"
+        },
+        {
+          "name": "Consign to Memory",
+          "avg": 2.7,
+          "pct": 34,
+          "category": "counter"
+        },
+        {
+          "name": "Thoughtseize",
+          "avg": 3.1,
+          "pct": 28,
+          "category": "discard"
+        }
+      ],
+      "sideboard": [
+        {
+          "name": "Consign to Memory",
+          "avg": 3.0,
+          "pct": 90,
+          "category": "counter"
+        },
+        {
+          "name": "Obsidian Charmaw",
+          "avg": 2.4,
+          "pct": 72,
+          "category": "artifact hate"
+        },
+        {
+          "name": "Rest in Peace",
+          "avg": 2.1,
+          "pct": 48,
+          "category": "graveyard hate"
+        }
+      ]
+    },
+    {
+      "name": "Tron",
+      "count": 28,
+      "maindeck": [
+        {
+          "name": "Boseiju, Who Endures",
+          "avg": 1.0,
+          "pct": 43,
+          "category": "artifact hate"
+        }
+      ],
+      "sideboard": [
+        {
+          "name": "Haywire Mite",
+          "avg": 1.0,
+          "pct": 25,
+          "category": "artifact hate"
+        }
+      ]
+    },
+    {
+      "name": "Eldrazi",
+      "count": 25,
+      "maindeck": [
+        {
+          "name": "Boseiju, Who Endures",
+          "avg": 2.0,
+          "pct": 84,
+          "category": "artifact hate"
+        },
+        {
+          "name": "Haywire Mite",
+          "avg": 1.0,
+          "pct": 80,
+          "category": "artifact hate"
+        }
+      ],
+      "sideboard": [
+        {
+          "name": "Nature's Claim",
+          "avg": 1.9,
+          "pct": 72,
+          "category": "artifact hate"
+        }
+      ]
+    },
+    {
+      "name": "Yawgmoth",
+      "count": 22,
+      "maindeck": [
+        {
+          "name": "Boseiju, Who Endures",
+          "avg": 2.0,
+          "pct": 100,
+          "category": "artifact hate"
+        },
+        {
+          "name": "Haywire Mite",
+          "avg": 1.0,
+          "pct": 82,
+          "category": "artifact hate"
+        }
+      ],
+      "sideboard": [
+        {
+          "name": "Force of Vigor",
+          "avg": 2.0,
+          "pct": 100,
+          "category": "artifact hate"
+        },
+        {
+          "name": "Thoughtseize",
+          "avg": 2.0,
+          "pct": 100,
+          "category": "discard"
+        },
+        {
+          "name": "Prismatic Ending",
+          "avg": 1.1,
+          "pct": 86,
+          "category": "artifact hate"
+        }
+      ]
+    },
+    {
+      "name": "Belcher",
+      "count": 22,
+      "maindeck": [
+        {
+          "name": "Force of Negation",
+          "avg": 3.0,
+          "pct": 86,
+          "category": "counter"
+        }
+      ],
+      "sideboard": [
+        {
+          "name": "Consign to Memory",
+          "avg": 3.9,
+          "pct": 86,
+          "category": "counter"
+        },
+        {
+          "name": "Harbinger of the Seas",
+          "avg": 1.5,
+          "pct": 68,
+          "category": "land hate"
+        }
+      ]
+    },
+    {
+      "name": "Izzet Steel-Cutter",
+      "count": 18,
+      "maindeck": [],
+      "sideboard": [
+        {
+          "name": "Consign to Memory",
+          "avg": 3.9,
+          "pct": 100,
+          "category": "counter"
+        },
+        {
+          "name": "Force of Negation",
+          "avg": 2.0,
+          "pct": 67,
+          "category": "counter"
+        },
+        {
+          "name": "Harbinger of the Seas",
+          "avg": 2.0,
+          "pct": 28,
+          "category": "land hate"
+        },
+        {
+          "name": "Blood Moon",
+          "avg": 1.8,
+          "pct": 22,
+          "category": "land hate"
+        }
+      ]
+    },
+    {
+      "name": "Esper Reanimator",
+      "count": 17,
+      "maindeck": [
+        {
+          "name": "Thoughtseize",
+          "avg": 3.9,
+          "pct": 100,
+          "category": "discard"
+        },
+        {
+          "name": "Solitude",
+          "avg": 4.0,
+          "pct": 94,
+          "category": "removal"
+        },
+        {
+          "name": "Prismatic Ending",
+          "avg": 3.9,
+          "pct": 94,
+          "category": "artifact hate"
+        }
+      ],
+      "sideboard": [
+        {
+          "name": "Consign to Memory",
+          "avg": 3.9,
+          "pct": 100,
+          "category": "counter"
+        },
+        {
+          "name": "Force of Negation",
+          "avg": 3.9,
+          "pct": 100,
+          "category": "counter"
+        }
+      ]
+    },
+    {
+      "name": "Hardened Scales",
+      "count": 11,
+      "maindeck": [
+        {
+          "name": "Boseiju, Who Endures",
+          "avg": 2.0,
+          "pct": 100,
+          "category": "artifact hate"
+        },
+        {
+          "name": "Haywire Mite",
+          "avg": 1.0,
+          "pct": 100,
+          "category": "artifact hate"
+        }
+      ],
+      "sideboard": [
+        {
+          "name": "Damping Sphere",
+          "avg": 2.3,
+          "pct": 100,
+          "category": "land hate"
+        },
+        {
+          "name": "Nature's Claim",
+          "avg": 2.0,
+          "pct": 100,
+          "category": "artifact hate"
+        },
+        {
+          "name": "Force of Vigor",
+          "avg": 1.0,
+          "pct": 91,
+          "category": "artifact hate"
+        }
+      ]
+    }
+  ]
+}

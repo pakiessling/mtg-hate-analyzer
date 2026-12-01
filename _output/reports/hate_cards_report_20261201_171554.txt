@@ -1,0 +1,295 @@
+================================================================================
+MODERN HATE CARDS ANALYSIS
+Source: Videre API /archetypes/modern  |  window: 2026-10-31 -> 2026-12-01 (last 31 days)
+================================================================================
+
+
+ELDRAZI RAMP
+--------------------------------------------------------------------------------
+
+  MAINDECK:
+    • Boseiju, Who Endures                     avg:  1.9x  |   99% of decks
+    • Haywire Mite                             avg:  1.0x  |   96% of decks
+
+  SIDEBOARD:
+    • Nature's Claim                           avg:  2.0x  |   99% of decks
+
+
+BOROS ENERGY
+--------------------------------------------------------------------------------
+
+  MAINDECK:
+    • Blood Moon                               avg:  1.2x  |   40% of decks
+
+  SIDEBOARD:
+    • Obsidian Charmaw                         avg:  2.8x  |   99% of decks
+    • Rest in Peace                            avg:  1.7x  |   71% of decks
+    • Blood Moon                               avg:  1.2x  |   68% of decks
+    • Prismatic Ending                         avg:  1.1x  |   31% of decks
+    • Damping Sphere                           avg:  1.9x  |   25% of decks
+
+
+AMULET TITAN
+--------------------------------------------------------------------------------
+
+  MAINDECK:
+    • Boseiju, Who Endures                     avg:  2.9x  |  100% of decks
+
+  SIDEBOARD:
+    • Force of Vigor                           avg:  1.6x  |   98% of decks
+
+
+AFFINITY
+--------------------------------------------------------------------------------
+
+  SIDEBOARD:
+    • Consign to Memory                        avg:  2.9x  |   95% of decks
+    • Damping Sphere                           avg:  1.7x  |   81% of decks
+    • Blood Moon                               avg:  1.3x  |   33% of decks
+    • Thoughtseize                             avg:  3.5x  |   30% of decks
+
+
+RUBY STORM
+--------------------------------------------------------------------------------
+
+  MAINDECK:
+    • Boseiju, Who Endures                     avg:  1.9x  |   22% of decks
+
+  SIDEBOARD:
+    • Prismatic Ending                         avg:  3.6x  |   78% of decks
+    • Thoughtseize                             avg:  3.9x  |   44% of decks
+    • Nature's Claim                           avg:  3.3x  |   24% of decks
+
+
+RAKDOS MIDRANGE
+--------------------------------------------------------------------------------
+
+  MAINDECK:
+    • Thoughtseize                             avg:  4.0x  |  100% of decks
+    • Blood Moon                               avg:  1.0x  |   93% of decks
+
+  SIDEBOARD:
+    • Blood Moon                               avg:  1.1x  |   93% of decks
+    • Obsidian Charmaw                         avg:  2.6x  |   91% of decks
+    • Inquisition of Kozilek                   avg:  1.3x  |   89% of decks
+
+
+IZZET PROWESS
+--------------------------------------------------------------------------------
+
+  SIDEBOARD:
+    • Consign to Memory                        avg:  3.9x  |   98% of decks
+    • Obsidian Charmaw                         avg:  1.3x  |   49% of decks
+
+
+JESKAI ENERGY
+--------------------------------------------------------------------------------
+
+  MAINDECK:
+    • Solitude                                 avg:  4.0x  |  100% of decks
+    • Consign to Memory                        avg:  1.4x  |   72% of decks
+    • Prismatic Ending                         avg:  1.0x  |   46% of decks
+
+  SIDEBOARD:
+    • Obsidian Charmaw                         avg:  3.4x  |   96% of decks
+    • Consign to Memory                        avg:  2.3x  |   95% of decks
+    • Prismatic Ending                         avg:  1.0x  |   58% of decks
+
+
+LIVING END
+--------------------------------------------------------------------------------
+
+  MAINDECK:
+    • Force of Negation                        avg:  4.0x  |  100% of decks
+
+  SIDEBOARD:
+    • Force of Vigor                           avg:  1.9x  |   98% of decks
+    • Obsidian Charmaw                         avg:  1.4x  |   38% of decks
+
+
+NEOBRAND
+--------------------------------------------------------------------------------
+
+  MAINDECK:
+    • Consign to Memory                        avg:  4.0x  |  100% of decks
+    • Boseiju, Who Endures                     avg:  1.0x  |   85% of decks
+
+  SIDEBOARD:
+    • Nature's Claim                           avg:  2.5x  |   74% of decks
+
+
+ESPER BLINK
+--------------------------------------------------------------------------------
+
+  MAINDECK:
+    • Solitude                                 avg:  4.0x  |  100% of decks
+    • Thoughtseize                             avg:  3.9x  |  100% of decks
+    • Witch Enchanter                          avg:  3.8x  |   78% of decks
+    • Consign to Memory                        avg:  1.4x  |   60% of decks
+    • Pest Control                             avg:  2.0x  |   49% of decks
+    • Prismatic Ending                         avg:  2.8x  |   31% of decks
+
+  SIDEBOARD:
+    • Consign to Memory                        avg:  3.1x  |  100% of decks
+    • White Orchid Phantom                     avg:  2.1x  |   64% of decks
+    • Ashiok, Dream Render                     avg:  1.5x  |   31% of decks
+    • Force of Negation                        avg:  1.3x  |   27% of decks
+
+
+GORYO'S VENGEANCE
+--------------------------------------------------------------------------------
+
+  MAINDECK:
+    • Thoughtseize                             avg:  3.4x  |   98% of decks
+    • Force of Negation                        avg:  2.2x  |   98% of decks
+    • Solitude                                 avg:  4.0x  |   95% of decks
+    • Prismatic Ending                         avg:  2.1x  |   95% of decks
+    • Consign to Memory                        avg:  1.3x  |   34% of decks
+
+  SIDEBOARD:
+    • Consign to Memory                        avg:  3.6x  |   98% of decks
+
+
+DIMIR MIDRANGE
+--------------------------------------------------------------------------------
+
+  MAINDECK:
+    • Thoughtseize                             avg:  3.7x  |   86% of decks
+    • Force of Negation                        avg:  3.1x  |   84% of decks
+    • Harbinger of the Seas                    avg:  1.4x  |   59% of decks
+    • Consign to Memory                        avg:  1.4x  |   25% of decks
+
+  SIDEBOARD:
+    • Consign to Memory                        avg:  3.6x  |  100% of decks
+    • Harbinger of the Seas                    avg:  2.0x  |   84% of decks
+
+
+GRIXIS REANIMATOR
+--------------------------------------------------------------------------------
+
+  MAINDECK:
+    • Thoughtseize                             avg:  4.0x  |  100% of decks
+    • Inquisition of Kozilek                   avg:  1.2x  |   62% of decks
+
+  SIDEBOARD:
+    • Consign to Memory                        avg:  3.7x  |  100% of decks
+    • Damping Sphere                           avg:  2.0x  |   81% of decks
+
+
+MONO-BLACK MIDRANGE
+--------------------------------------------------------------------------------
+
+  MAINDECK:
+    • Thoughtseize                             avg:  4.0x  |  100% of decks
+    • Inquisition of Kozilek                   avg:  2.0x  |  100% of decks
+
+  SIDEBOARD:
+    • Damping Sphere                           avg:  2.0x  |   91% of decks
+    • Ashiok, Dream Render                     avg:  1.0x  |   91% of decks
+    • Force of Despair                         avg:  1.0x  |   89% of decks
+
+
+TEMUR PROWESS
+--------------------------------------------------------------------------------
+
+  SIDEBOARD:
+    • Obsidian Charmaw                         avg:  2.2x  |   97% of decks
+    • Consign to Memory                        avg:  3.0x  |   91% of decks
+
+
+DOMAIN ZOO
+--------------------------------------------------------------------------------
+
+  MAINDECK:
+    • Leyline Binding                          avg:  4.0x  |  100% of decks
+    • Stubborn Denial                          avg:  2.8x  |  100% of decks
+    • Consign to Memory                        avg:  2.7x  |   34% of decks
+    • Thoughtseize                             avg:  3.1x  |   28% of decks
+
+  SIDEBOARD:
+    • Consign to Memory                        avg:  3.0x  |   90% of decks
+    • Obsidian Charmaw                         avg:  2.4x  |   72% of decks
+    • Rest in Peace                            avg:  2.1x  |   48% of decks
+
+
+TRON
+--------------------------------------------------------------------------------
+
+  MAINDECK:
+    • Boseiju, Who Endures                     avg:  1.0x  |   43% of decks
+
+  SIDEBOARD:
+    • Haywire Mite                             avg:  1.0x  |   25% of decks
+
+
+ELDRAZI
+--------------------------------------------------------------------------------
+
+  MAINDECK:
+    • Boseiju, Who Endures                     avg:  2.0x  |   84% of decks
+    • Haywire Mite                             avg:  1.0x  |   80% of decks
+
+  SIDEBOARD:
+    • Nature's Claim                           avg:  1.9x  |   72% of decks
+
+
+YAWGMOTH
+--------------------------------------------------------------------------------
+
+  MAINDECK:
+    • Boseiju, Who Endures                     avg:  2.0x  |  100% of decks
+    • Haywire Mite                             avg:  1.0x  |   82% of decks
+
+  SIDEBOARD:
+    • Force of Vigor                           avg:  2.0x  |  100% of decks
+    • Thoughtseize                             avg:  2.0x  |  100% of decks
+    • Prismatic Ending                         avg:  1.1x  |   86% of decks
+
+
+BELCHER
+--------------------------------------------------------------------------------
+
+  MAINDECK:
+    • Force of Negation                        avg:  3.0x  |   86% of decks
+
+  SIDEBOARD:
+    • Consign to Memory                        avg:  3.9x  |   86% of decks
+    • Harbinger of the Seas                    avg:  1.5x  |   68% of decks
+
+
+IZZET STEEL-CUTTER
+--------------------------------------------------------------------------------
+
+  SIDEBOARD:
+    • Consign to Memory                        avg:  3.9x  |  100% of decks
+    • Force of Negation                        avg:  2.0x  |   67% of decks
+    • Harbinger of the Seas                    avg:  2.0x  |   28% of decks
+    • Blood Moon                               avg:  1.8x  |   22% of decks
+
+
+ESPER REANIMATOR
+--------------------------------------------------------------------------------
+
+  MAINDECK:
+    • Thoughtseize                             avg:  3.9x  |  100% of decks
+    • Solitude                                 avg:  4.0x  |   94% of decks
+    • Prismatic Ending                         avg:  3.9x  |   94% of decks
+
+  SIDEBOARD:
+    • Consign to Memory                        avg:  3.9x  |  100% of decks
+    • Force of Negation                        avg:  3.9x  |  100% of decks
+
+
+HARDENED SCALES
+--------------------------------------------------------------------------------
+
+  MAINDECK:
+    • Boseiju, Who Endures                     avg:  2.0x  |  100% of decks
+    • Haywire Mite                             avg:  1.0x  |  100% of decks
+
+  SIDEBOARD:
+    • Damping Sphere                           avg:  2.3x  |  100% of decks
+    • Nature's Claim                           avg:  2.0x  |  100% of decks
+    • Force of Vigor                           avg:  1.0x  |   91% of decks
+
+================================================================================
